@@ -81,23 +81,6 @@
                 {
 
                     "type": "minecraft:item",
-                    "name": "minecraft:wind_charge",
-                    "functions":[
-                        {
-                            "function": "minecraft:set_count",
-                            "add": false,
-                            "count": {
-                                "type": "minecraft:uniform",
-                                "max": 8,
-                                "min": 3
-                            }
-                        }
-                    ],
-                    "weight": 3
-                },
-                {
-
-                    "type": "minecraft:item",
                     "name": "minecraft:ender_pearl",
                     "functions":[
                         {
@@ -110,16 +93,6 @@
                             "count": 1
                         }
                     ],
-                    "weight": 2
-                },
-                {
-                    "type": "minecraft:loot_table",
-                    "value": "doomedchunk:guns/m320",
-                    "weight": 2
-                },
-                {
-                    "type": "minecraft:loot_table",
-                    "value": "doomedchunk:guns/rpg7",
                     "weight": 1
                 }
             ]

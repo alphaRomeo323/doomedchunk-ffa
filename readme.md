@@ -3,16 +3,15 @@
 
 ## アイテムを集めて銃撃戦!
 
-**DoomedChunk**は["Timeless and Classics Zero"(TaCZ)](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero) (現在は[非公式NeoForge Port版](https://www.curseforge.com/minecraft/mc-mods/tacz-1-21-1))を使用した1.21.1 NeoForge向けPVPシステムです。KrunkerやApex Legends、コンソール版MinecraftのPVPモードにインスパイアされて制作しました。
+**DoomedChunk**は["Timeless and Classics Zero"(TaCZ)](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero) を使用した1.21.1 NeoForge向けPVPシステムです。KrunkerやApex Legends、コンソール版MinecraftのPVPモードにインスパイアされて制作しました。
 
 ### ゲームシステム
 
 - 1試合5分のサクサクプレイ
 - ロールバックシステム搭載で地形破壊ができる
-- チェストを漁って強力な武器やアイテムを集めよう
+- チェストを漁って武器やアイテムを集めよう
 - 無限復活システム、アイテムは死んだ場所に残される
 - 長時間生存していると発光により居場所がバレる
-- 強力な武器が1つのマッチに1回ポップする。探して優位をとれ!
 - エンドゲームでは逆襲のための強力な武器が支給される
 - 推奨プレイ人数: 4~10人
 

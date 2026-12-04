@@ -10,5 +10,9 @@
     {
         "function":"set_custom_data",
         "tag": "{HasBulletInBarrel:true, GunFireMode:\"BURST\", GunId:\"tacz:db_short\", GunCurrentAmmoCount:2}"
+    },
+    {
+        "function":"set_custom_data",
+        "tag":"{AttachmentEXTENDED_MAG:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:ammo_mod_overpressure_recoil\"}},count:1, id:\"tacz:attachment\"}}"
     }
 ]

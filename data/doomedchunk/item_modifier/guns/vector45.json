@@ -26,5 +26,9 @@
     {
         "function":"set_custom_data",
         "tag":"{AttachmentGRIP:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:grip_osovets_black\"}},count:1, id:\"tacz:attachment\"}}"
+    },
+    {
+        "function":"set_custom_data",
+        "tag":"{AttachmentSTOCK:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:oem_stock_heavy\"}},count:1, id:\"tacz:attachment\"}}"
     }
 ]

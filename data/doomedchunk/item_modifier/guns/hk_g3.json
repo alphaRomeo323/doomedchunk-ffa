@@ -13,14 +13,18 @@
     },
     {
         "function":"set_custom_data",
-        "tag":"{AttachmentSCOPE:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:sight_exp3\"}},count:1, id:\"tacz:attachment\"}}"
+        "tag":"{AttachmentSCOPE:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:scope_hamr\"}},count:1, id:\"tacz:attachment\"}}"
     },
     {
         "function":"set_custom_data",
-        "tag":"{AttachmentSTOCK:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:stock_militech_b5\"}},count:1, id:\"tacz:attachment\"}}"
+        "tag":"{AttachmentSTOCK:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:stock_tactical_ar\"}},count:1, id:\"tacz:attachment\"}}"
     },
     {
         "function":"set_custom_data",
         "tag":"{AttachmentGRIP:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:grip_magpul_afg_2\"}},count:1, id:\"tacz:attachment\"}}"
+    },
+    {
+        "function":"set_custom_data",
+        "tag":"{AttachmentMUZZLE:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:muzzle_brake_cyclone_d2\"}},count:1, id:\"tacz:attachment\"}}"
     }
 ]

@@ -17,7 +17,7 @@
     },
     {
         "function":"set_custom_data",
-        "tag":"{AttachmentSTOCK:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:stock_tactical_ar\"}},count:1, id:\"tacz:attachment\"}}"
+        "tag":"{AttachmentSTOCK:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:stock_heavy_ctr\"}},count:1, id:\"tacz:attachment\"}}"
     },
     {
         "function":"set_custom_data",

@@ -26,6 +26,10 @@
                 {
                     "type": "minecraft:loot_table",
                     "value": "doomedchunk:guns/taurus500"
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "doomedchunk:guns/rpg7"
                 }
             ]
         }

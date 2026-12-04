@@ -13,18 +13,23 @@
     },
     {
         "function":"set_custom_data",
-        "tag":"{AttachmentSCOPE:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:sight_552\"}},count:1, id:\"tacz:attachment\"}}"
+        "tag":"{AttachmentSCOPE:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:sight_552\"}},count:1, id:\"tacz:attachment\"},SlotAdapters:{SCOPE:\"tacz:riser_rail_mid\"}}"
     },
     {
         "function":"set_custom_data",
-        "tag":"{AttachmentSTOCK:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:stock_sba3\"}},count:1, id:\"tacz:attachment\"}}"
+        "tag":"{AttachmentSTOCK:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:stock_carbon_bone_c5\"}},count:1, id:\"tacz:attachment\"}}"
     },
     {
         "function":"set_custom_data",
         "tag":"{AttachmentMUZZLE:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:muzzle_silencer_knight_qd\"}},count:1, id:\"tacz:attachment\"}}"
     },
+    
     {
         "function":"set_custom_data",
         "tag":"{AttachmentGRIP:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:grip_td\"}},count:1, id:\"tacz:attachment\"}}"
+    },
+    {
+        "function":"set_custom_data",
+        "tag":"{AttachmentLASER:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:oem_side_cover\"}},count:1, id:\"tacz:attachment\"}}"
     }
 ]

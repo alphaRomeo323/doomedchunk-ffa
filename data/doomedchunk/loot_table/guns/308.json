@@ -75,22 +75,11 @@
                 {
                     "type": "minecraft:item",
                     "name": "tacz:modern_kinetic_gun",
-                    "weight": 5,
+                    "weight": 4,
                     "functions":[
                         {
                             "function": "minecraft:reference",
-                            "name":"doomedchunk:guns/m700"
-                        }
-                    ]
-                },
-                {
-                    "type": "minecraft:item",
-                    "name": "tacz:modern_kinetic_gun",
-                    "weight": 3,
-                    "functions":[
-                        {
-                            "function": "minecraft:reference",
-                            "name":"doomedchunk:guns/mk14"
+                            "name":"doomedchunk:guns/mk20"
                         }
                     ]
                 },

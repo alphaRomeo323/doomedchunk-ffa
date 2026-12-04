@@ -14,7 +14,7 @@
                         },
                         {
                             "add": false,
-                            "count": 3,
+                            "count": 2,
                             "function": "minecraft:set_count"
                         }
                     ],
