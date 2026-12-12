@@ -17,9 +17,9 @@ schedule clear doomedchunk:schedule/half_min
 schedule clear doomedchunk:schedule/sec
 schedule clear doomedchunk:timer/kill
 
-# freezeWorldGenを持つエンティティが居なければ、ワールドを再生成する
+# freeze_world_genのpresetが設定されていなければ、ワールドを再生成する
 execute unless score #freeze_world_gen preset matches 1.. \
-        run function doomedchunk:generate with storage doomedchunk:rollback
+        run function doomedchunk:generate
 
 # リスポーン地点チェック用のクリーパーをキルする
 function dc_dev:schedule/delete_respawn_checker
@@ -31,9 +31,8 @@ tellraw @a {"text":"初期化が完了しました","color":"yellow"}
 execute if score #debug_log preset matches 1.. \
         run return 2
 
-# デバッグ関係のゲームルールをfalseにする
-gamerule logAdminCommands false
-gamerule sendCommandFeedback false
-gamerule reducedDebugInfo true
+# log_debugのpresetが設定されていなければ、debugデバッグ関係のゲームルールを無効にする
+execute unless score #log_debug preset matches 1.. \
+        run function dc_dev:disable_debug_log
 
 return 1
