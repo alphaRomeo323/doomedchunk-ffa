@@ -31,8 +31,8 @@
                 
             },
             "minecraft:food":{
-                "nutrition":5,
-                "saturation":15,
+                "nutrition":20,
+                "saturation":20,
                 "can_always_eat":true
             }
         }

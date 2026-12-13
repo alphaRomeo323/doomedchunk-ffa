@@ -79,7 +79,7 @@
                     "functions":[
                         {
                             "function": "minecraft:reference",
-                            "name":"doomedchunk:guns/mk20"
+                            "name":"doomedchunk:guns/scar_mk20"
                         }
                     ]
                 },

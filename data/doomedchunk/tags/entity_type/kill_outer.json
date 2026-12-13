@@ -3,6 +3,8 @@
     "values":[
         "minecraft:ender_pearl",
         "bombs:thrown_dynamite",
+        "lrtactical:explode_grenade",
+        "lrtactical:stun_grenade",
         "minecraft:wind_charge",
         "minecraft:tnt",
         "#minecraft:arrows",

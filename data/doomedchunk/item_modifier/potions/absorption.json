@@ -28,11 +28,6 @@
                     {"id":"minecraft:absorption","duration":12000,"amplifier":15,"show_particles":false}
                 ]
                 
-            },
-            "minecraft:food":{
-                "nutrition":5,
-                "saturation":6,
-                "can_always_eat":true
             }
         }
     }

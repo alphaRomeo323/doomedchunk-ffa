@@ -14,28 +14,22 @@
                             "add": false,
                             "count": {
                                 "type": "minecraft:uniform",
-                                "max": 4,
-                                "min": 1
+                                "max": 6,
+                                "min": 2
+                            }
+                        },
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "minecraft:food":{
+                                    "nutrition":5,
+                                    "saturation":10,
+                                    "can_always_eat":true
+                                }
                             }
                         }
                     ],
                     "weight": 48
-                },
-                {
-                    "type": "minecraft:item",
-                    "name": "minecraft:golden_carrot",
-                    "functions":[
-                        {
-                            "function": "minecraft:set_count",
-                            "add": false,
-                            "count": {
-                                "type": "minecraft:uniform",
-                                "max": 8,
-                                "min": 4
-                            }
-                        }
-                    ],
-                    "weight": 8
                 },
                 {
                     "type": "minecraft:item",
@@ -63,6 +57,39 @@
                         }
                     ],
                     "weight": 16
+                },
+                {
+                    "type": "minecraft:item",
+                    "name": "minecraft:potion",
+                    "functions":[
+                        {
+                            "function": "minecraft:reference",
+                            "name":"doomedchunk:potions/speed"
+                        }
+                    ],
+                    "weight": 8
+                },
+                {
+                    "type": "minecraft:item",
+                    "name": "minecraft:potion",
+                    "functions":[
+                        {
+                            "function": "minecraft:reference",
+                            "name":"doomedchunk:potions/invisibility"
+                        }
+                    ],
+                    "weight": 3
+                },
+                {
+                    "type": "minecraft:item",
+                    "name": "minecraft:potion",
+                    "functions":[
+                        {
+                            "function": "minecraft:reference",
+                            "name":"doomedchunk:potions/resistance"
+                        }
+                    ],
+                    "weight": 3
                 },
                 {
                     "type": "minecraft:item",

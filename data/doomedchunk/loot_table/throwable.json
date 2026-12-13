@@ -7,26 +7,60 @@
             "entries":[
                 {
                     "type": "minecraft:item",
-                    "name": "bombs:dynamite",
+                    "name": "lrtactical:throwable",
                     "functions":[
-                        {
-                            "function":"set_components",
-                            "components": {
-                                "bombs:modifiers": ["golden","lethal","quickdraw"],
-                                "bombs:tier": 3
-                            }
-                        },
                         {
                             "function": "minecraft:set_count",
                             "add": false,
+                            "count": 2
+                        },
+                        {
+                            "function": "minecraft:reference",
+                            "name": "doomedchunk:grenade/m67"
+                        }
+                    ],
+                    "weight": 6
+                },
+                {
+                    "type": "minecraft:item",
+                    "name": "lrtactical:throwable",
+                    "functions":[
+                        
+                        {
+                            "function": "minecraft:set_count",
+                            "add": false,
+                            "count": 4
+                        },
+                        {
+                            "function": "minecraft:reference",
+                            "name": "doomedchunk:grenade/rgn"
+                        }
+                    ],
+                    "weight": 6
+                },
+                {
+                    "type": "minecraft:item",
+                    "name": "lrtactical:throwable",
+                    "functions":[
+                        {
+                            "function": "minecraft:reference",
+                            "name": "doomedchunk:grenade/flash_grenade"
+                        },
+                        {
+                            "function": "minecraft:set_count",
+                            "conditions":[{
+                                "condition": "minecraft:random_chance",
+                                "chance": 0.5
+                            }],
+                            "add": true,
                             "count": {
                                 "type": "minecraft:uniform",
-                                "max": 8,
-                                "min": 3
+                                "max": 2,
+                                "min": 1
                             }
                         }
                     ],
-                    "weight": 8
+                    "weight": 3
                 },
                 {
 
@@ -51,7 +85,7 @@
                             }
                         }
                     ],
-                    "weight": 4
+                    "weight": 3
                 },
                 {
 
@@ -76,7 +110,7 @@
                             }
                         }
                     ],
-                    "weight": 4
+                    "weight": 3
                 },
                 {
 
@@ -90,7 +124,11 @@
                                 "chance": 0.2
                             }],
                             "add": true,
-                            "count": 1
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "max": 2,
+                                "min": 1
+                            }
                         }
                     ],
                     "weight": 1

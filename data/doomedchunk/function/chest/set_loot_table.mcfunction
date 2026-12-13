@@ -5,7 +5,7 @@
 
 # NBTをセット
 execute at @s positioned ~ ~0.2 ~ \
-        run data modify block ~ ~ ~ LootTable set value "doomedchunk:chests/default"
+        run data modify block ~ ~ ~ LootTable set value "doomedchunk:chests/common"
 
 # チェスト補充済みフラグを立てる
 scoreboard players set @s chest 1
