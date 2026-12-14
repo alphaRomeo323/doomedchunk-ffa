@@ -12,4 +12,4 @@ execute as @a[tag=admin] \
 # 管理者がワールドに存在しないなら、一時管理者をランダムに1名選出する
 execute unless entity @a[tag=admin] \
         unless entity @a[scores={temp_admin=1..}] \
-        as @r run function doomedchunk:player/set_temporary_admin
+        as @r run function doomedchunk:admin/temp_set
