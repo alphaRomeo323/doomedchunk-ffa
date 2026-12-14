@@ -1,0 +1,8 @@
+[
+    {
+        "function":"set_enchantments",
+        "enchantments":{
+            "minecraft:vanishing_curse": 1
+        }
+    }
+]

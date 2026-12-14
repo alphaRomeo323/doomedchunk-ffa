@@ -9,7 +9,7 @@
                     "functions": [
                         {
                             "function":"minecraft:reference",
-                            "name": "doomedchunk:books/description"
+                            "name": "doomedchunk:books/admin"
                         } 
                     ]
                 }

@@ -14,7 +14,7 @@
         },
         {
             "bonus_rolls": 0.0,
-            "rolls": 1,
+            "rolls": 2,
             "entries":[
                 {
                     "type": "minecraft:loot_table",
@@ -26,6 +26,7 @@
                     "value": "doomedchunk:throwable",
                     "weight": 5
                 },
+                
                 {
                     "type": "minecraft:empty",
                     "weight": 1
@@ -47,13 +48,8 @@
                     "weight": 2
                 },
                 {
-                    "type": "minecraft:loot_table",
-                    "value": "doomedchunk:guns/common",
-                    "weight": 1
-                },
-                {
                     "type": "minecraft:empty",
-                    "weight": 2
+                    "weight": 3
                 }
             ]
         }

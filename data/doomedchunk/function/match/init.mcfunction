@@ -21,12 +21,24 @@ execute if score #change_pickaxe preset matches 1.. \
 execute unless score #change_pickaxe preset matches 1.. \
         run tag @a[team=in_game] remove pickaxe
 
+# change_intermediateが1以上なら5.56mm弾を7.62mm弾に置き換える
+execute if score #change_intermediate preset matches 1.. \
+        run tag @a[team=in_game] add 762x39
+execute unless score #change_intermediate preset matches 1.. \
+        run tag @a[team=in_game] remove 762x39
+
+# change_pistolが1以上なら9mm弾を45ACP弾に置き換える
+execute if score #change_intermediate preset matches 1.. \
+        run tag @a[team=in_game] add 45acp
+execute unless score #change_intermediate preset matches 1.. \
+        run tag @a[team=in_game] remove 45acp
+
 # インベントリクリア
 clear @a[team=in_game]
 
 # フィールドに転送
 gamemode adventure @a[team=in_game]
-execute as @a[team=in_game] run function doomedchunk:player/respawn
+execute as @a[team=in_game] run function doomedchunk:player/respawn/field
 
 # フィールドに固定
 execute as @a[team=in_game] \

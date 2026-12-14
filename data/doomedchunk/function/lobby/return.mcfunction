@@ -1,4 +1,4 @@
-### doomedchunk:player/return_to_lobby ロビーへ戻す処理を行う関数
+### doomedchunk:lobby/return ロビーへ戻す処理を行う関数
 # waitチームのリスポーン地点(default: doomedchunk:respawn_point.lobbyに格納)の座標をマクロとして渡すこと
 
 # アナウンス
@@ -40,8 +40,8 @@ execute if entity @e[tag=matchTimer] \
         run return 1
 
 # 管理者にゲーム開始トリガーを配る
-execute if entity @s[tag=admin] run function doomedchunk:lobby/get_admin_book
+execute if entity @s[tag=admin] run function doomedchunk:admin/get_book
 execute if entity @a[tag=admin] run return 2
 # 一時管理者にゲーム開始トリガーを配る
-execute if score @s temp_admin matches 1.. run function doomedchunk:lobby/get_admin_book
+execute if score @s temp_admin matches 1.. run function doomedchunk:admin/get_book
 return 3

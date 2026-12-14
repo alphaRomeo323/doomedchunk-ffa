@@ -1,4 +1,4 @@
-### doomedchunk:player/set_temporary_admin 一時管理者に割り当てられた際に実行する関数
+#> doomedchunk:temp_set 一時管理者を設定・記録する
 
 # 一時管理者の権限を付与
 scoreboard players set @s temp_admin 1

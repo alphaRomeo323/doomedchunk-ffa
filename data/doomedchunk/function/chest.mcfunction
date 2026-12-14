@@ -17,12 +17,21 @@ execute as @e[tag=lootingPoint,scores={chest=2}] \
         unless data block ~ ~0.2 ~ LootTable \
         run kill @n[type=minecraft:slime]
 
+
+
 # 空であるチェストから補充済みフラグを外す
 execute as @e[tag=lootingPoint,scores={chest=1..}] \
         at @s positioned ~ ~0.2 ~ \
         unless data block ~ ~ ~ LootTable \
         if items block ~ ~ ~ container.* minecraft:air \
         run scoreboard players set @s chest 0
+
+# スペシャルルートがなかったら、1/3でスペシャルルートを設定する
+execute store result score #random_special_loot calc \
+        unless entity @e[tag=lootingPoint, scores={chest=2}] \
+        run random value 1..3
+execute if score #random_special_loot calc matches 1 \
+        run function doomedchunk:chest/set_special_table
 
 # 補充フラグが外れているチェストに対しランダムにアイテム補充
 execute as @e[tag=lootingPoint,scores={chest=0},sort=random,limit=6] \

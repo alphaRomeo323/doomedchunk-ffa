@@ -40,6 +40,9 @@ scoreboard objectives add kills playerKillCount "キル数"
 ## death_detect : 死亡したプレイヤーを追跡する
 scoreboard objectives add death_detect deathCount
 
+## health : 体力をカウントする
+scoreboard objectives add health health
+
 ## change_mode : ゲームモードを切り替える
 scoreboard objectives add change_mode trigger
 
@@ -110,8 +113,8 @@ execute store result score #matchLevel match_level run random value 1..32767
 ## exec_main : 1以上の値を入れると、"doomedchunk:main"がtickにより自動実行される
 # scoreboard players set #exec_main preset 0
 
-## debug_log: 1以上の値を入れると、ログ削減関係のゲールルール自動設定がスキップされる
-# scoreboard players set #debug_log preset 0
+## log_debug: 1以上の値を入れると、ログ削減関係のゲールルール自動設定がスキップされる
+# scoreboard players set #log_debug preset 0
 
 ## freeze_world_gen : 1以上の値を入れると、リロード・タイマー生成時のgenerateコマンドが無効化される
 # scoreboard players set #freeze_world_gen preset 0

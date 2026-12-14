@@ -6,12 +6,10 @@ scoreboard players reset @s death_detect
 # in_gameチームでないとき、ここで終了
 execute as @s[team=!in_game] run return fail
 
-# リスポーン待機タグをつける
-tag @s add waitRespawn
 # リスポーン地点を待機場所に設定
 $execute positioned $(pos_x) $(pos_y) $(pos_z) run spawnpoint
 # リスポーン待機時間を初期化
-scoreboard players set @s respawn_timer -30
+scoreboard players set @s respawn_timer 0
 # 生存時間を初期化
 scoreboard players set @s living_time 0
 # そのマッチにおける累計死亡回数を加算

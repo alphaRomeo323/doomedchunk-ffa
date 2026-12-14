@@ -24,7 +24,7 @@
                         "mainhand": {
                             "items": ["tacz:modern_kinetic_gun"],
                             "predicates": {
-                                "custom_data":"{GunId:\"tacz:m95\"}"
+                                "custom_data":"{GunId:\"tacz:m95\", HasBulletInBarrel:false}"
                             }
                         }
                     }
@@ -38,7 +38,7 @@
                         "mainhand": {
                             "items": ["tacz:modern_kinetic_gun"],
                             "predicates": {
-                                "custom_data":"{GunId:\"tacz:p90\"}"
+                                "custom_data":"{GunId:\"tacz:p90\", HasBulletInBarrel:false}"
                             }
                         }
                     }
@@ -71,7 +71,7 @@
                         }
                     }
                 }
-            },
+            }
         ]
     }
 ]

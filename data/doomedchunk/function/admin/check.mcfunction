@@ -1,4 +1,4 @@
-### doomedchunk:player/temporary_admin 管理者の不在を検知し一時的にゲームをスタートさせるプレイヤーを配置する関数
+### doomedchunk:admin/check 管理者の不在を監視する
 
 # 一時管理者がワールドに存在しないなら、一時管理者からその権限を剝奪する
 $execute unless entity @a[name=$(name)] \

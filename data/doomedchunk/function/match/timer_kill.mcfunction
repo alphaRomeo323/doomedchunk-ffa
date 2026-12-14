@@ -11,7 +11,7 @@ function doomedchunk:display/rank
 
 # ロビーに戻す
 execute as @a[team=in_game] \
-        run function doomedchunk:player/return_to_lobby \
+        run function doomedchunk:lobby/return \
             with storage doomedchunk:respawn_point lobby
 
 # 死体処理

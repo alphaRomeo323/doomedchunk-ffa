@@ -26,8 +26,12 @@ jobs:
             --exclude='.git/' \
             --exclude='.github/' \
             --exclude='.gitignore' \
+            --exclude='spyglass.json' \
+            --exclude='.vscode/' \
+            --exclude='mcdoc/' \
             --exclude='*.md' \
             --exclude='*.markdown' \
+            --exclude='*.txt' \
             ./ "$RUNNER_TEMP/release-package/"
 
           cd "$RUNNER_TEMP/release-package"

@@ -6,7 +6,7 @@ execute if entity @e[tag=matchTimer] \
         run return run function doomedchunk:error/timer_alrady_exist
 
 # 実行者をロビーに戻す
-execute as @s run function doomedchunk:player/return_to_lobby \
+execute as @s run function doomedchunk:lobby/return \
                         with storage doomedchunk:respawn_point lobby
 
 # タイマーエンティティ生成

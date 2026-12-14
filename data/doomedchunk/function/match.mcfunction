@@ -1,4 +1,4 @@
-### doomedchunk:timer タイマーエンティティ関係の関数
+### doomedchunk:match マッチ振興関係の関数
 # タイマーエンティティ(通常では"matchTimer"タグが付いたエンティティ)を実行者にして実行すること
 
 # スコアボードを増加させる
@@ -26,11 +26,7 @@ execute if score @s match_timer matches 0 \
 # ゲーム内の毎tick処理が行われるギミックを処理
 execute if score @s match_timer matches 0.. \
         if score @s match_timer <= #matchTime preset \
-        run function doomedchunk:timer/in_game
-
-# スペシャルルート
-execute if score @s match_timer = #specialLootTime preset \
-        run function doomedchunk:chest/set_special_table
+        run function doomedchunk:match/progress
 
 # エンドゲームを有効にする
 execute if score @s match_timer = #end_game preset \
@@ -47,4 +43,4 @@ execute if score @s match_timer = #matchTime preset \
 
 # タイマーオブジェクトの削除・ロビーに戻す
 execute if score @s match_timer = #matchTime preset \
-        run schedule function doomedchunk:timer/kill 5s append
+        run schedule function doomedchunk:match/timer_kill 5s append

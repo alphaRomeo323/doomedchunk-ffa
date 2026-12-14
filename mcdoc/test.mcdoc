@@ -1,0 +1,7 @@
+inject enum(string) ::java::util::text::Keybind {
+	Reload = "key.tacz.reload.desc",
+	Crawl = "key.tacz.clawl.desc",
+	FireSelect = "key.tacz.fire_select.desc",
+	Zoom = "key.tacz.zoom.desc",
+	Interact = "key.tacz.interact.desc"
+}
