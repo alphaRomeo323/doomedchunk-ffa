@@ -26,6 +26,6 @@ execute as @a if predicate doomedchunk:special_guns_no_ammo \
 effect clear @a[nbt={AbsorptionAmount:0f}] minecraft:absorption
 
 # 水の中にいるならイルカの好意を受け取る
-execute as @a anchored eyes \
-        at @s if block ^ ^ ^ minecraft:water \
+execute as @a[scores={food=15..}] \
+        at @s if block ~ ~ ~ minecraft:water \
         run effect give @s minecraft:dolphins_grace 1 0 true

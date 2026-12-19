@@ -15,7 +15,11 @@ tellraw @s {"type":"text", "text":"このワールドではTaCZを使ったFFA�
 tellraw @s {"type":"text", "text":"黄色いメッセージは全てのプレイヤーに見えますが、 水色のメッセージは自分にしか見えません","color":"aqua"}
 tellraw @s {"type":"text", "text":"下線付きメッセージをクリックでコマンドなどがトリガーされます","clickEvent":{"action":"open_url","value":"https://github.com/alphaRomeo323/doomedchunk-ffa-sample"},"color":"aqua","underlined":true}
 tellraw @s {"type":"text", "text":"(↑のメッセージはこのPVPの遊び方のサイトに飛びます)","color":"aqua"}
-tellraw @s {"type":"text", "text":"重要な仕様: この環境ではインベントリを開いた状態でも移動することができます","color":"aqua"}
+
+# 操作Tipsを表示
+execute store result score #tips_number calc \
+    run random roll 1..9
+function doomedchunk:display/tips
 
 # 遊び方の本を渡す
 loot give @s loot doomedchunk:newbie

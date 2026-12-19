@@ -16,11 +16,6 @@
                     {"id":"minecraft:invisibility","duration":600,"amplifier":1,"show_particles":false,"show_icon":true}
                 ]
                 
-            },
-            "minecraft:food":{
-                "nutrition":3,
-                "saturation":6,
-                "can_always_eat":true
             }
         }
     }

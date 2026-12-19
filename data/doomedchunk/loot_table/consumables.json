@@ -12,18 +12,14 @@
                         {
                             "function": "minecraft:set_count",
                             "add": false,
-                            "count": {
-                                "type": "minecraft:uniform",
-                                "max": 6,
-                                "min": 2
-                            }
+                            "count": 3
                         },
                         {
                             "function": "set_components",
                             "components": {
                                 "minecraft:food":{
                                     "nutrition":5,
-                                    "saturation":10,
+                                    "saturation":20,
                                     "can_always_eat":true
                                 }
                             }

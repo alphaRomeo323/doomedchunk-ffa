@@ -7,7 +7,7 @@ tag @s add waitRespawn
 # ゲームモードをspectatorにする
 gamemode spectator @s
 
-# キルカメラ準備 (実行対象が変わるため、渡す)
+# キルカメラ準備 (実行対象が変わるため、calcに渡す)
 scoreboard players operation #killPlayerSearch calc = @s death_number
 
 # キルしたプレイヤーが生存しているかをチェックする

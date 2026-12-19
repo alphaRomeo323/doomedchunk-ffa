@@ -26,7 +26,6 @@
                     "value": "doomedchunk:throwable",
                     "weight": 5
                 },
-                
                 {
                     "type": "minecraft:empty",
                     "weight": 1

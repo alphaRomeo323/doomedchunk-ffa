@@ -18,7 +18,7 @@ scoreboard players add total: kills 1
 # 最後に攻撃したプレイヤーに対する効果
 # 最後に攻撃したプレイヤーのHPを回復
 execute on attacker \
-        run effect give @s minecraft:instant_health 1 1 true
+        run effect give @s[type=player] minecraft:instant_health 1 1 true
 # 最後に攻撃したプレイヤーのハイライト値を増加
 execute on attacker \
         run scoreboard players operation @s living_time += #highlightKillAddition preset

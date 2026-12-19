@@ -29,6 +29,10 @@ execute as @a[team=wait,scores={change_mode=1}] \
         run function doomedchunk:lobby/return \
                 with storage doomedchunk:respawn_point lobby
 
+# Tipsを表示
+execute as @a[scores={tips=1}] \
+        run function doomedchunk:display/tips
+
 # 一時管理者権限の制御
 function doomedchunk:admin/check with storage doomedchunk:temp_admin
 

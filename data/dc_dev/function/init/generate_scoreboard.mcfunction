@@ -13,7 +13,7 @@ scoreboard objectives add match_level dummy
 ## kill_number : キルカメラ用
 scoreboard objectives add kill_number dummy
 
-## death_number : キルカメラ用 kill_numberが一致してるプレイヤーに対してspectateを行う
+## death_number : キルカメラ用 kill_numberが一致してるプレイヤーにキルカメラを設定するために用いる
 scoreboard objectives add death_number dummy
 
 ## calc : 計算用。毎tickリセットが行われる
@@ -43,17 +43,20 @@ scoreboard objectives add death_detect deathCount
 ## health : 体力をカウントする
 scoreboard objectives add health health
 
+## food : 満腹度をカウントする
+scoreboard objectives add food food
+
 ## change_mode : ゲームモードを切り替える
 scoreboard objectives add change_mode trigger
 
 ## start : ゲームスタートを行う
 scoreboard objectives add start trigger
 
+## tips : tipsを表示する
+scoreboard objectives add tips trigger
+
 ## temp_admin : 一時管理者の識別を行う
 scoreboard objectives add temp_admin dummy
-
-## game_flag : ギミック開発の補助にどうぞ
-scoreboard objectives add game_flag dummy
 
 # スコアボードの表示設定
 scoreboard objectives setdisplay list kills
@@ -79,8 +82,11 @@ scoreboard players set #matchTime preset 6000
 ## end_game : エンドゲーム(初期武器強化)の開始値 [Default: 4200tick=3分30秒]
 scoreboard players set #end_game preset 4200
 
-## specialLootTime : スペシャルルートが行われる時間 [Default: 3000tick=2分30秒]
-scoreboard players set #specialLootTime preset 3000
+## specialLootTime : スペシャルルートが行われる時間 [Default: 0:フィールドにスペシャルルートがなければランダムに設定]
+# 1.. : ゲーム開始からこれで指定されたtickで配置
+# 0 : フィールドにスペシャルルートがなければランダムに設定
+# -1 : フィールドにスペシャルルートがあるかにかかわらずランダムに設定
+scoreboard players set #specialLootTime preset 0
 
 ## maxWaitTime : リスポーン待機時間の最高値 [Default: 100tick=5秒]
 scoreboard players set #maxWaitTime preset 100

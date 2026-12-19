@@ -17,11 +17,6 @@
                     {"id":"minecraft:resistance","duration":400,"amplifier":1,"show_particles":false,"show_icon":true}
                 ]
                 
-            },
-            "minecraft:food":{
-                "nutrition":5,
-                "saturation":6,
-                "can_always_eat":true
             }
         }
     }

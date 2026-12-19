@@ -50,6 +50,9 @@ execute as @a[team=in_game] \
 # スコアボードの初期化
 scoreboard players set * kills 0
 
+# Tipsを表示
+execute as @a run function doomedchunk:display/tips
+
 # 残り時間を設定
 # calcに計算用定数を用意
 scoreboard players set #hundred calc 100
