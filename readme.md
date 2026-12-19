@@ -37,7 +37,7 @@
 ### Outpost in Plane
 前哨基地"から"狙うか、はたまた前哨基地"を"狙うか
 
-[Download](https://dir.hakuteialpha.com/doomedchunk/maps/outpost/dc_outpost_in_plains-v0.10.3.zip)
+[Download](https://dir.hakuteialpha.com/doomedchunk/maps/outpost/dc_outpost_in_plains-v0.12.0.zip)
 
 このマップを遊ぶには以下の追加Modが必要です
 - [MmmMmmMmmMmm](https://www.curseforge.com/minecraft/mc-mods/mmmmmmmmmmmm)
