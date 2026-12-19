@@ -18,7 +18,7 @@ tellraw @s {"type":"text", "text":"(↑のメッセージはこのPVPの遊び�
 
 # 操作Tipsを表示
 execute store result score #tips_number calc \
-    run random roll 1..9
+    run random value 1..9
 function doomedchunk:display/tips
 
 # 遊び方の本を渡す

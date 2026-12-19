@@ -7,7 +7,7 @@ scoreboard players reset @s tips
 # 既に値がセットされていればスルー
 execute unless score #tips_number calc matches 1.. \
         store result score #tips_number calc \
-        run random roll 1..36
+        run random value 1..36
 # Tips
 tellraw @s {"type":"text", "text":"★Tips:","color":"aqua"}
 
