@@ -8,6 +8,7 @@ item modify entity @s weapon.mainhand doomedchunk:initial_gun
 
 # 弾薬の支給
 item replace entity @s inventory.0 with tacz:ammo[minecraft:custom_data={AmmoId:"tacz:9mm"}] 30
+execute if score #change_pistol preset matches 1.. run item replace entity @s inventory.0 with tacz:ammo[minecraft:custom_data={AmmoId:"tacz:45acp"}] 30
 
 # 終了
 return 1
