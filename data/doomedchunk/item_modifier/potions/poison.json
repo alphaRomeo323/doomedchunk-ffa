@@ -15,7 +15,7 @@
                 "custom_color":8439583,
                 "custom_effects":[
                     {"id":"minecraft:poison","duration":100,"amplifier":3,"show_particles":false,"show_icon":true},
-                    {"id":"minecraft:hunger","duration":100,"amplifier":3,"show_particles":false}
+                    {"id":"minecraft:hunger","duration":400,"amplifier":9,"show_particles":false,"show_icon":true}
                 ]
                 
             }

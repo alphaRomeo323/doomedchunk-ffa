@@ -9,7 +9,7 @@
     },
     {
         "function":"set_custom_data",
-        "tag": "{HasBulletInBarrel:true, GunFireMode:\"AUTO\", GunId:\"tacz:aa12\", GunCurrentAmmoCount:8}"
+        "tag": "{HasBulletInBarrel:true, GunFireMode:\"AUTO\", GunId:\"tacz:aa12\", GunCurrentAmmoCount:16}"
     },
     {
         "function":"set_custom_data",

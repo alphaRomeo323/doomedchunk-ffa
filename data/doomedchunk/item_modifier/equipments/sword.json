@@ -6,7 +6,7 @@
                 "id": "doomedchunk:melee_buff",
                 "attribute": "minecraft:generic.attack_damage",
                 "operation": "add_value",
-                "amount": 37,
+                "amount": 44,
                 "slot": ["mainhand"]
             },
             {

@@ -81,6 +81,17 @@
                             "name":"doomedchunk:guns/vector45"
                         }
                     ]
+                },
+                {
+                    "type": "minecraft:item",
+                    "name": "tacz:modern_kinetic_gun",
+                    "weight": 3,
+                    "functions":[
+                        {
+                            "function": "minecraft:reference",
+                            "name":"doomedchunk:guns/m1866"
+                        }
+                    ]
                 }
             ]
         }

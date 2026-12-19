@@ -14,5 +14,9 @@
     {
         "function":"set_custom_data",
         "tag":"{AttachmentSCOPE:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:sight_uh1\"}},count:1, id:\"tacz:attachment\"}}"
+    },
+    {
+        "function":"set_custom_data",
+        "tag":"{AttachmentMUZZLE:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:muzzle_silencer_sg\"}},count:1, id:\"tacz:attachment\"}}"
     }
 ]

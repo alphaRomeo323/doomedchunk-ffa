@@ -1,0 +1,83 @@
+{
+    "type": "minecraft:chest",
+    "pools":[
+        {
+            "bonus_rolls": 0.0,
+            "rolls": 1,
+            "entries":[
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "doomedchunk:guns/9mm",
+                    "weight": 6,
+                    "conditions": [{
+                        "condition": "inverted",
+                        "term": [{
+                            "condition": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "nbt": {
+                                    "Tags":["45acp"]
+                                }
+                            }
+                        }]
+                    }]
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "doomedchunk:guns/45acp",
+                    "weight": 6,
+                    "conditions": [{
+                            "condition": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "nbt": {
+                                    "Tags":["45acp"]
+                                }
+                            }
+                    }]
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "doomedchunk:guns/556x45",
+                    "weight": 5,
+                    "conditions": [{
+                        "condition": "inverted",
+                        "term": [{
+                            "condition": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "nbt": {
+                                    "Tags":["762x39"]
+                                }
+                            }
+                        }]
+                    }]
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "doomedchunk:guns/762x39",
+                    "weight": 5,
+                    "conditions": [{
+                            "condition": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "nbt": {
+                                    "Tags":["762x39"]
+                                }
+                            }
+                    }]
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "doomedchunk:guns/308",
+                    "weight": 3
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "doomedchunk:guns/12g",
+                    "weight": 3
+                }
+            ]
+        }
+    ]
+}

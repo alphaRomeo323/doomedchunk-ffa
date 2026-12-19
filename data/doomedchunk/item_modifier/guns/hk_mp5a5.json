@@ -13,11 +13,11 @@
     },
     {
         "function":"set_custom_data",
-        "tag":"{AttachmentSCOPE:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:sight_coyote\"}},count:1, id:\"tacz:attachment\"}}"
+        "tag":"{AttachmentSCOPE:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:sight_uh1\"}},count:1, id:\"tacz:attachment\"}}"
     },
     {
         "function":"set_custom_data",
-        "tag":"{AttachmentSTOCK:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:stock_moe\"}},count:1, id:\"tacz:attachment\"}}"
+        "tag":"{AttachmentSTOCK:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:oem_stock_unfolded\"}},count:1, id:\"tacz:attachment\"}}"
     },
     {
         "function":"set_custom_data",

@@ -1,0 +1,14 @@
+[
+    {
+        "function": "minecraft:set_name",
+        "name":{
+            "translate": "item.lrtactical.rgn",
+            "italic":false,
+            "color": "red"
+        }
+    },
+    {
+        "function":"set_custom_data",
+        "tag": "{ThrowableId:\"lrtactical:rgn\"}"
+    }
+]

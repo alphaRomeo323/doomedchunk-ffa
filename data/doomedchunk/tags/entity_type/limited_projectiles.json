@@ -1,0 +1,13 @@
+{
+    "replace":false,
+    "values":[
+        "#doomedchunk:teleport_projectiles",
+        "#minecraft:impact_projectiles",
+        "bombs:thrown_dynamite",
+        "lrtactical:explode_grenade",
+        "lrtactical:stun_grenade",
+        "minecraft:wind_charge",
+        "minecraft:tnt",
+        "tacz:bullet"
+    ]
+}

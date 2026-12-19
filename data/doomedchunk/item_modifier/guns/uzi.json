@@ -13,10 +13,10 @@
     },
     {
         "function":"set_custom_data",
-        "tag":"{AttachmentSCOPE:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:sight_srs_02\"}},count:1, id:\"tacz:attachment\"}}"
+        "tag":"{AttachmentSCOPE:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:sight_deltapoint_pistol\"}},count:1, id:\"tacz:attachment\"},SlotAdapters:{SCOPE:\"tacz:riser_pistol_low\"}}"
     },
     {
         "function":"set_custom_data",
-        "tag":"{AttachmentMUZZLE:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:muzzle_compensator_trident\"}},count:1, id:\"tacz:attachment\"}}"
+        "tag":"{AttachmentMUZZLE:{components:{\"minecraft:custom_data\":{AttachmentId:\"tacz:muzzle_brake_cthulhu\"}},count:1, id:\"tacz:attachment\"}}"
     }
 ]

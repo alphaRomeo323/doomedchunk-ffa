@@ -9,8 +9,5 @@ item modify entity @s weapon.mainhand doomedchunk:initial_gun
 # 弾薬の支給
 item replace entity @s inventory.0 with tacz:ammo[minecraft:custom_data={AmmoId:"tacz:9mm"}] 30
 
-# パンの支給
-give @s minecraft:bread 2
-
 # 終了
 return 1

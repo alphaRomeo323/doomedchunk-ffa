@@ -1,0 +1,77 @@
+[
+    {
+        "condition": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate" : {
+            "equipment":{
+                "mainhand": {
+                    "items": ["tacz:modern_kinetic_gun"],
+                    "predicates": {
+                        "custom_data":"{GunCurrentAmmoCount:0}"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "condition": "any_of",
+        "terms": [
+            {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate" : {
+                    "equipment":{
+                        "mainhand": {
+                            "items": ["tacz:modern_kinetic_gun"],
+                            "predicates": {
+                                "custom_data":"{GunId:\"tacz:m95\", HasBulletInBarrel:false}"
+                            }
+                        }
+                    }
+                }
+            },
+            {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate" : {
+                    "equipment":{
+                        "mainhand": {
+                            "items": ["tacz:modern_kinetic_gun"],
+                            "predicates": {
+                                "custom_data":"{GunId:\"tacz:p90\", HasBulletInBarrel:false}"
+                            }
+                        }
+                    }
+                }
+            },
+            {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate" : {
+                    "equipment":{
+                        "mainhand": {
+                            "items": ["tacz:modern_kinetic_gun"],
+                            "predicates": {
+                                "custom_data":"{GunId:\"tacz:taurus500\"}"
+                            }
+                        }
+                    }
+                }
+            },
+            {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate" : {
+                    "equipment":{
+                        "mainhand": {
+                            "items": ["tacz:modern_kinetic_gun"],
+                            "predicates": {
+                                "custom_data":"{GunId:\"tacz:pkm\"}"
+                            }
+                        }
+                    }
+                }
+            }
+        ]
+    }
+]

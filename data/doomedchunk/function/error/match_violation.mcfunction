@@ -12,5 +12,8 @@ effect give @s minecraft:instant_health 1 4 true
 
 # ロビーに戻す
 execute as @s run return \
-                run function doomedchunk:player/return_to_lobby \
+                run function doomedchunk:lobby/return \
                     with storage doomedchunk:respawn_point lobby
+
+# 失敗扱いで終了
+return fail

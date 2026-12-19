@@ -89,7 +89,7 @@
                     "functions":[
                         {
                             "function": "minecraft:reference",
-                            "name":"doomedchunk:guns/aug"
+                            "name":"doomedchunk:guns/mk18"
                         }
                     ]
                 },

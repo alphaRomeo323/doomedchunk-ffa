@@ -11,11 +11,16 @@ execute at @e[tag=lootingPoint] \
         positioned ~ ~0.2 ~ \
         run fill ~-1 ~ ~-1 ~1 ~10 ~1 minecraft:air replace #minecraft:sand
 
-# スペシャルルートがすでに開けられていたら表示用スライムを殺害
+# スペシャルルートがすでに開けられていたら通常チェストと同じ処理に変更して表示用スライムを殺害
 execute as @e[tag=lootingPoint,scores={chest=2}] \
         at @s \
         unless data block ~ ~0.2 ~ LootTable \
         run kill @n[type=minecraft:slime]
+
+execute as @e[tag=lootingPoint,scores={chest=2}] \
+        at @s \
+        unless data block ~ ~0.2 ~ LootTable \
+        run scoreboard players set @s chest 1
 
 # 空であるチェストから補充済みフラグを外す
 execute as @e[tag=lootingPoint,scores={chest=1..}] \
@@ -23,6 +28,17 @@ execute as @e[tag=lootingPoint,scores={chest=1..}] \
         unless data block ~ ~ ~ LootTable \
         if items block ~ ~ ~ container.* minecraft:air \
         run scoreboard players set @s chest 0
+
+# スペシャルルートがなかったら、1/3でスペシャルルートを設定する(プリセットが0または-1の時)
+execute store result score #random_special_loot calc \
+        if score #specialLootTime preset matches 0 \
+        unless entity @e[tag=lootingPoint, scores={chest=2}] \
+        run random value 1..3
+execute store result score #random_special_loot calc \
+        if score #specialLootTime preset matches -1 \
+        run random value 1..3
+execute if score #random_special_loot calc matches 1 \
+        run function doomedchunk:chest/set_special_table
 
 # 補充フラグが外れているチェストに対しランダムにアイテム補充
 execute as @e[tag=lootingPoint,scores={chest=0},sort=random,limit=6] \

@@ -7,7 +7,8 @@
             "entries":[
                 {
                     "type": "minecraft:loot_table",
-                    "value": "doomedchunk:chests/default"
+                    "value": "doomedchunk:guns/special",
+                    "weight": 1
                 }
             ]
         },
@@ -17,15 +18,37 @@
             "entries":[
                 {
                     "type": "minecraft:loot_table",
-                    "value": "doomedchunk:guns/m95"
+                    "value": "doomedchunk:consumables",
+                    "weight": 5
                 },
                 {
                     "type": "minecraft:loot_table",
-                    "value": "doomedchunk:guns/p90"
+                    "value": "doomedchunk:throwable",
+                    "weight": 5
+                },
+                {
+                    "type": "minecraft:empty",
+                    "weight": 1
+                }
+            ]
+        },
+        {
+            "bonus_rolls": 0.0,
+            "rolls": 1,
+            "entries":[
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "doomedchunk:armor",
+                    "weight": 1
                 },
                 {
                     "type": "minecraft:loot_table",
-                    "value": "doomedchunk:guns/taurus500"
+                    "value": "doomedchunk:equipments",
+                    "weight": 3
+                },
+                {
+                    "type": "minecraft:empty",
+                    "weight": 2
                 }
             ]
         }

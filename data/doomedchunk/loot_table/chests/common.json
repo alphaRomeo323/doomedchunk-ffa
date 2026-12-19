@@ -1,0 +1,56 @@
+{
+    "type": "minecraft:chest",
+    "pools":[
+        {
+            "bonus_rolls": 0.0,
+            "rolls": 1,
+            "entries":[
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "doomedchunk:guns/common",
+                    "weight": 1
+                }
+            ]
+        },
+        {
+            "bonus_rolls": 0.0,
+            "rolls": 2,
+            "entries":[
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "doomedchunk:consumables",
+                    "weight": 5
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "doomedchunk:throwable",
+                    "weight": 5
+                },
+                {
+                    "type": "minecraft:empty",
+                    "weight": 1
+                }
+            ]
+        },
+        {
+            "bonus_rolls": 0.0,
+            "rolls": 1,
+            "entries":[
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "doomedchunk:armor",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "doomedchunk:equipments",
+                    "weight": 2
+                },
+                {
+                    "type": "minecraft:empty",
+                    "weight": 3
+                }
+            ]
+        }
+    ]
+}
