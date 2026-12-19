@@ -1,7 +1,7 @@
 ### doomedchunk:chest/set_special_loot スペシャルルートを設定する
 
 # 1か所を選定
-scoreboard players set @e[tag=lootingPoint,limit=1,sort=random] chest 2
+scoreboard players set @e[tag=lootingPoint,scores={chest=0..1},sort=random,limit=1] chest 2
 
 # ルートテーブルをセット
 execute at @e[tag=lootingPoint,scores={chest=2}] \

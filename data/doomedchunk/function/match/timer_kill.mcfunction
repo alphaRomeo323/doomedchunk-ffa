@@ -31,7 +31,7 @@ execute store result score #matchLevel match_level \
         run random value 1..32767
 
 # Tipsを表示
-execute as @a run function doomedchunk:display/tips
+execute as @a[team=wait,gamemode=!spectator] run function doomedchunk:display/tips
 
 # 終了
 return 1

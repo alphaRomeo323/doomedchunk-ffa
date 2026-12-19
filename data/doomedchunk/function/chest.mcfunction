@@ -28,7 +28,11 @@ execute as @e[tag=lootingPoint,scores={chest=1..}] \
 
 # スペシャルルートがなかったら、1/3でスペシャルルートを設定する
 execute store result score #random_special_loot calc \
+        if score #specialLootTime preset matches 0 \
         unless entity @e[tag=lootingPoint, scores={chest=2}] \
+        run random value 1..3
+execute store result score #random_special_loot calc \
+        if score #specialLootTime preset matches -1 \
         run random value 1..3
 execute if score #random_special_loot calc matches 1 \
         run function doomedchunk:chest/set_special_table

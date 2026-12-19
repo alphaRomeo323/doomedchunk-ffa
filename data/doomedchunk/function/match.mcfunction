@@ -28,6 +28,11 @@ execute if score @s match_timer matches 0.. \
         if score @s match_timer <= #matchTime preset \
         run function doomedchunk:match/progress
 
+# スペシャルルート
+execute if score #specialLootTime preset matches 1.. \
+        if score @s match_timer = #specialLootTime preset \
+        run function doomedchunk:chest/set_special_table
+
 # エンドゲームを有効にする
 execute if score @s match_timer = #end_game preset \
         run tellraw @a {"text":"出現する武器が強化されます!","color":"yellow","bold":true}
