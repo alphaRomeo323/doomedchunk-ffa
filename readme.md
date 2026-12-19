@@ -18,14 +18,8 @@
 ## 必須Mod
 ### データパックの依存Mod
 **以下のModを導入しないと動作しません!**
-- [TaCZ Neoforge Port](https://www.curseforge.com/minecraft/mc-mods/tacz-1-21-1)
-- [Bombs](https://www.curseforge.com/minecraft/mc-mods/boom-bombs)
-
-### ワールドデータの依存Mod
-ワールド次第では、以下のModが必要となるかもしれません
-- [Create](https://www.curseforge.com/minecraft/mc-mods/create)
-- [MmmMmmMmmMmm](https://www.curseforge.com/minecraft/mc-mods/mmmmmmmmmmmm)
-- [Moonlight Lib](https://www.curseforge.com/minecraft/mc-mods/selene)
+- [Timeless and Classics Zero(TaCZ)](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero)
+- [LesRaisinn Tactical Equipments](https://www.curseforge.com/minecraft/mc-mods/tacz-lesraisins-tactical-equipements)
 
 ### ゲームシステムを改善するMod
 このデータパックは、以下のModが導入されている前提でバランス調整を行っています
@@ -37,12 +31,17 @@
 - TacticalOverhaul  
   独自のゲームバランス調整用Modです。盾の仕様変更、一部ダメージのiframe無効化、ポーション飛距離の調整等が含まれます  
   [Download Latest](https://dir.hakuteialpha.com/doomedchunk/tactical_overhaul/tactical_overhaul-1.21.1-0.0.3.3.jar)
+- [TaCZ Tweaks](https://www.curseforge.com/minecraft/mc-mods/tacz-tweaks)
 
 ## Sample World
 ### Outpost in Plane
 前哨基地"から"狙うか、はたまた前哨基地"を"狙うか
 
 [Download](https://dir.hakuteialpha.com/doomedchunk/maps/outpost/dc_outpost_in_plains-v0.10.3.zip)
+
+このマップを遊ぶには以下の追加Modが必要です
+- [MmmMmmMmmMmm](https://www.curseforge.com/minecraft/mc-mods/mmmmmmmmmmmm)
+- [Moonlight Lib](https://www.curseforge.com/minecraft/mc-mods/selene)
 
 ## 新規マップ開発
 

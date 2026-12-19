@@ -12,6 +12,7 @@ execute at @e[tag=lootingPoint,scores={chest=2}] \
 tellraw @a {"text":"スペシャルルートが配置されました!","color":"yellow","bold":true}
 execute as @a at @s run playsound minecraft:entity.firework_rocket.launch player @s ~ ~ ~ 0.8
 execute at @e[tag=lootingPoint,scores={chest=2}] \
+        unless entity @e[type=slime,distance=..1] \
         run summon minecraft:slime ~ ~ ~ {Size:0,NoAI:true,DeathLootTable:'doomedchunk:chests/dummy',Glowing:true,Invulnerable:true,Tags:["specialLootDisplay"]}
 
 # 終了
