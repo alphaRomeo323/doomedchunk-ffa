@@ -12,9 +12,9 @@ execute as @s run function doomedchunk:display/stop_observe
 # カメラターゲットをランダムに選出してタグ付け
 tag @r[team=in_game, tag=!waitRespawn] add camTarget
 
-# カメラターゲットが存在するなら、キルカメラと同じ仕組みでテレポート
+# カメラターゲットが存在するなら、その目の前にテレポート
 execute as @s if entity @e[tag=camTarget] \
-        run return run function doomedchunk:spectator/kill_camera
+        run return run function doomedchunk:spectator/player_camera
 
 # 観戦地点(ランダムなリスポーンポイント)にテレポート
 teleport @s @e[limit=1,tag=respawnPoint,sort=random]

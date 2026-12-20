@@ -7,7 +7,7 @@ scoreboard players reset @s tips
 # 既に値がセットされていればスルー
 execute unless score #tips_number calc matches 1.. \
         store result score #tips_number calc \
-        run random value 1..36
+        run random value 1..39
 # Tips
 tellraw @s {"type":"text", "text":"★Tips:","color":"aqua"}
 
@@ -136,9 +136,32 @@ execute if score #tips_number calc matches 9 \
     ] \
 }
 
+execute if score #tips_number calc matches 10 \
+        run tellraw @s \
+{ \
+    "color": "aqua", \
+    "translate": "doomedchunk.tips.37", \
+    "fallback": "銃に装備されている一部のスコープは, %sで覗きながら%sを押して倍率変更もしくはサイト切替が可能です", \
+    "with": [ \
+        {"keybind": "key.tacz.aim.desc", "color":"white"}, \
+        {"keybind": "key.tacz.zoom.desc", "color":"white"} \
+    ] \
+}
+
+execute if score #tips_number calc matches 11 \
+        run tellraw @s \
+{ \
+    "color": "aqua", \
+    "translate": "doomedchunk.tips.38", \
+    "fallback": "銃のリロードには%sを使用します", \
+    "with": [ \
+        {"keybind": "key.tacz.reload.desc", "color":"white"} \
+    ] \
+}
+
 ## アイテムについてのTips
 
-execute if score #tips_number calc matches 10 \
+execute if score #tips_number calc matches 12 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -153,7 +176,7 @@ execute if score #tips_number calc matches 10 \
     ] \
 }
 
-execute if score #tips_number calc matches 11 \
+execute if score #tips_number calc matches 13 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -166,7 +189,7 @@ execute if score #tips_number calc matches 11 \
     ] \
 }
 
-execute if score #tips_number calc matches 12 \
+execute if score #tips_number calc matches 14 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -174,7 +197,7 @@ execute if score #tips_number calc matches 12 \
     "fallback": "満腹度を高めに維持すると水中移動速度が向上します" \
 }
 
-execute if score #tips_number calc matches 13 \
+execute if score #tips_number calc matches 15 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -192,7 +215,7 @@ execute if score #tips_number calc matches 13 \
     ] \
 }
 
-execute if score #tips_number calc matches 14 \
+execute if score #tips_number calc matches 16 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -209,7 +232,7 @@ execute if score #tips_number calc matches 14 \
     ] \
 }
 
-execute if score #tips_number calc matches 15 \
+execute if score #tips_number calc matches 17 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -223,7 +246,7 @@ execute if score #tips_number calc matches 15 \
     ] \
 }
 
-execute if score #tips_number calc matches 16 \
+execute if score #tips_number calc matches 18 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -231,7 +254,7 @@ execute if score #tips_number calc matches 16 \
     "fallback": "防具は装備しないと効果がないよ！" \
 }
 
-execute if score #tips_number calc matches 17 \
+execute if score #tips_number calc matches 19 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -257,7 +280,7 @@ execute if score #tips_number calc matches 17 \
     ] \
 }
 
-execute if score #tips_number calc matches 18 \
+execute if score #tips_number calc matches 20 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -275,7 +298,7 @@ execute if score #tips_number calc matches 18 \
     ] \
 }
 
-execute if score #tips_number calc matches 19 \
+execute if score #tips_number calc matches 21 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -299,7 +322,7 @@ execute if score #tips_number calc matches 19 \
     ] \
 }
 
-execute if score #tips_number calc matches 20 \
+execute if score #tips_number calc matches 22 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -324,7 +347,7 @@ execute if score #tips_number calc matches 20 \
 }
 
 
-execute if score #tips_number calc matches 21 \
+execute if score #tips_number calc matches 23 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -341,7 +364,7 @@ execute if score #tips_number calc matches 21 \
     ] \
 }
 
-execute if score #tips_number calc matches 22 \
+execute if score #tips_number calc matches 24 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -358,7 +381,7 @@ execute if score #tips_number calc matches 22 \
     ] \
 }
 
-execute if score #tips_number calc matches 23 \
+execute if score #tips_number calc matches 25 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -375,7 +398,7 @@ execute if score #tips_number calc matches 23 \
     ] \
 }
 
-execute if score #tips_number calc matches 24 \
+execute if score #tips_number calc matches 26 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -392,7 +415,7 @@ execute if score #tips_number calc matches 24 \
     ] \
 }
 
-execute if score #tips_number calc matches 25 \
+execute if score #tips_number calc matches 27 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -403,7 +426,7 @@ execute if score #tips_number calc matches 25 \
     ] \
 }
 
-execute if score #tips_number calc matches 26 \
+execute if score #tips_number calc matches 28 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -414,7 +437,7 @@ execute if score #tips_number calc matches 26 \
     ] \
 }
 
-execute if score #tips_number calc matches 27 \
+execute if score #tips_number calc matches 29 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -426,7 +449,7 @@ execute if score #tips_number calc matches 27 \
     ] \
 }
 
-execute if score #tips_number calc matches 28 \
+execute if score #tips_number calc matches 30 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -437,7 +460,7 @@ execute if score #tips_number calc matches 28 \
     ] \
 }
 
-execute if score #tips_number calc matches 29 \
+execute if score #tips_number calc matches 31 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -454,8 +477,25 @@ execute if score #tips_number calc matches 29 \
     ] \
 }
 
+execute if score #tips_number calc matches 32 \
+        run tellraw @s \
+{ \
+    "color": "aqua", \
+    "translate": "doomedchunk.tips.39", \
+    "fallback": "%sなど, レーザサイトが付いた銃は腰撃ちでも精度が高いです", \
+    "with": [ \
+        { \
+            "translate":"tacz.gun.mk18.name", \
+            "color":"white", \
+            "hoverEvent": { \
+                "action": "show_item","contents": {"id": "tacz:modern_kinetic_gun", "components": {"minecraft:custom_data": {"GunId":"tacz:mk18"}}} \   
+            } \      
+        } \
+    ] \
+}
+
 ## 戦術やゲームシステムのtips
-execute if score #tips_number calc matches 30 \
+execute if score #tips_number calc matches 33 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -474,7 +514,7 @@ execute if score #tips_number calc matches 30 \
     ] \
 }
 
-execute if score #tips_number calc matches 31 \
+execute if score #tips_number calc matches 34 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -499,7 +539,7 @@ execute if score #tips_number calc matches 31 \
     ] \
 }
 
-execute if score #tips_number calc matches 32 \
+execute if score #tips_number calc matches 35 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -516,7 +556,7 @@ execute if score #tips_number calc matches 32 \
     ] \
 }
 
-execute if score #tips_number calc matches 33 \
+execute if score #tips_number calc matches 36 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -524,7 +564,7 @@ execute if score #tips_number calc matches 33 \
     "fallback": "スペシャルルートには強力な武器が入っています 白く光ったチェストを探してみよう" \
 }
 
-execute if score #tips_number calc matches 34 \
+execute if score #tips_number calc matches 37 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -535,7 +575,7 @@ execute if score #tips_number calc matches 34 \
     ] \
 }
 
-execute if score #tips_number calc matches 35 \
+execute if score #tips_number calc matches 38 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -543,7 +583,7 @@ execute if score #tips_number calc matches 35 \
     "fallback": "黄色くハイライトされたところに敵がいます 戦うか逃げるかはあなた次第" \
 }
 
-execute if score #tips_number calc matches 36 \
+execute if score #tips_number calc matches 39 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -554,6 +594,7 @@ execute if score #tips_number calc matches 36 \
         {"translate":"effect.minecraft.glowing", "color": "white"} \
     ] \
 }
+
 
 # 「もっと見る」を追加
 tellraw @s {"text":"もっと見る","clickEvent":{"action":"run_command","value":"/trigger tips set 1"},"color":"aqua","underlined":true}
