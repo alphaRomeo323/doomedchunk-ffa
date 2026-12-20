@@ -17,6 +17,6 @@ execute as @e[scores={kill_number=1..}] \
 
 # camTargetがいれば、キルカメラを実行
 execute as @s if entity @e[tag=camTarget] \
-        run return run function doomedchunk:spectator/kill_camera
+        run return run function doomedchunk:spectator/player_camera
 # 終了
 return 2
