@@ -2,7 +2,7 @@
     {
         "function": "minecraft:set_name",
         "name":{
-            "translate": "tacz.gun.rpk.name",
+            "translate": "tacz.gun.pkm.name",
             "italic":false,
             "color": "yellow"
         }

@@ -157,11 +157,30 @@ execute if score #tips_number calc matches 11 \
     "with": [ \
         {"keybind": "key.tacz.reload.desc", "color":"white"} \
     ] \
+},
+
+execute if score #tips_number calc matches 12 \
+        run tellraw @s \
+{ \
+    "color": "aqua", \
+    "translate": "doomedchunk.tips.44", \
+    "fallback": "%sは%sを押しながら投げると飛距離を弱められます 近場の敵に有効です", \
+    "with": [ \
+        { \
+            "translate":"", \
+            "fallback": "グレネード", \
+            "color":"white", \
+            "hoverEvent": { \
+                "action": "show_item","contents": {"id": "lrtactical:throwable", "components": {"minecraft:custom_data": {"ThrowableId":"lrtactical:m67"}}} \   
+            } \      
+        }, \
+        {"keybind": "key.sneak"} \
+    ] \
 }
 
 ## アイテムについてのTips
 
-execute if score #tips_number calc matches 12 \
+execute if score #tips_number calc matches 13 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -176,7 +195,7 @@ execute if score #tips_number calc matches 12 \
     ] \
 }
 
-execute if score #tips_number calc matches 13 \
+execute if score #tips_number calc matches 14 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -189,7 +208,7 @@ execute if score #tips_number calc matches 13 \
     ] \
 }
 
-execute if score #tips_number calc matches 14 \
+execute if score #tips_number calc matches 15 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -197,7 +216,7 @@ execute if score #tips_number calc matches 14 \
     "fallback": "満腹度を高めに維持すると水中移動速度が向上します" \
 }
 
-execute if score #tips_number calc matches 15 \
+execute if score #tips_number calc matches 16 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -215,7 +234,7 @@ execute if score #tips_number calc matches 15 \
     ] \
 }
 
-execute if score #tips_number calc matches 16 \
+execute if score #tips_number calc matches 17 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -232,7 +251,7 @@ execute if score #tips_number calc matches 16 \
     ] \
 }
 
-execute if score #tips_number calc matches 17 \
+execute if score #tips_number calc matches 18 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -246,7 +265,7 @@ execute if score #tips_number calc matches 17 \
     ] \
 }
 
-execute if score #tips_number calc matches 18 \
+execute if score #tips_number calc matches 19 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -254,7 +273,7 @@ execute if score #tips_number calc matches 18 \
     "fallback": "防具は装備しないと効果がないよ！" \
 }
 
-execute if score #tips_number calc matches 19 \
+execute if score #tips_number calc matches 20 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -280,7 +299,7 @@ execute if score #tips_number calc matches 19 \
     ] \
 }
 
-execute if score #tips_number calc matches 20 \
+execute if score #tips_number calc matches 21 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -298,7 +317,7 @@ execute if score #tips_number calc matches 20 \
     ] \
 }
 
-execute if score #tips_number calc matches 21 \
+execute if score #tips_number calc matches 22 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -322,7 +341,7 @@ execute if score #tips_number calc matches 21 \
     ] \
 }
 
-execute if score #tips_number calc matches 22 \
+execute if score #tips_number calc matches 23 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -347,7 +366,7 @@ execute if score #tips_number calc matches 22 \
 }
 
 
-execute if score #tips_number calc matches 23 \
+execute if score #tips_number calc matches 24 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -364,7 +383,7 @@ execute if score #tips_number calc matches 23 \
     ] \
 }
 
-execute if score #tips_number calc matches 24 \
+execute if score #tips_number calc matches 25 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -381,7 +400,7 @@ execute if score #tips_number calc matches 24 \
     ] \
 }
 
-execute if score #tips_number calc matches 25 \
+execute if score #tips_number calc matches 26 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -398,7 +417,7 @@ execute if score #tips_number calc matches 25 \
     ] \
 }
 
-execute if score #tips_number calc matches 26 \
+execute if score #tips_number calc matches 27 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -415,7 +434,7 @@ execute if score #tips_number calc matches 26 \
     ] \
 }
 
-execute if score #tips_number calc matches 27 \
+execute if score #tips_number calc matches 28 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -426,7 +445,7 @@ execute if score #tips_number calc matches 27 \
     ] \
 }
 
-execute if score #tips_number calc matches 28 \
+execute if score #tips_number calc matches 29 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -437,7 +456,7 @@ execute if score #tips_number calc matches 28 \
     ] \
 }
 
-execute if score #tips_number calc matches 29 \
+execute if score #tips_number calc matches 30 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -449,7 +468,7 @@ execute if score #tips_number calc matches 29 \
     ] \
 }
 
-execute if score #tips_number calc matches 30 \
+execute if score #tips_number calc matches 31 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -460,7 +479,7 @@ execute if score #tips_number calc matches 30 \
     ] \
 }
 
-execute if score #tips_number calc matches 31 \
+execute if score #tips_number calc matches 32 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -477,7 +496,7 @@ execute if score #tips_number calc matches 31 \
     ] \
 }
 
-execute if score #tips_number calc matches 32 \
+execute if score #tips_number calc matches 33 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -488,14 +507,14 @@ execute if score #tips_number calc matches 32 \
             "translate":"tacz.gun.mk18.name", \
             "color":"white", \
             "hoverEvent": { \
-                "action": "show_item","contents": {"id": "tacz:modern_kinetic_gun", "components": {"minecraft:custom_data": {"GunId":"tacz:mk18"}}} \   
+                "action": "show_item","contents": {"id": "tacz:modern_kinetic_gun", "components": {"minecraft:custom_data": {"GunId":"tacz:mk18", "AttachmentLASER":{"components":{"minecraft:custom_data":{"AttachmentId":"tacz:laser_nightstick"}},"count":1, "id":"tacz:attachment"}}}} \   
             } \      
         } \
     ] \
 }
 
 ## 戦術やゲームシステムのtips
-execute if score #tips_number calc matches 33 \
+execute if score #tips_number calc matches 34 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -514,7 +533,7 @@ execute if score #tips_number calc matches 33 \
     ] \
 }
 
-execute if score #tips_number calc matches 34 \
+execute if score #tips_number calc matches 35 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -539,7 +558,7 @@ execute if score #tips_number calc matches 34 \
     ] \
 }
 
-execute if score #tips_number calc matches 35 \
+execute if score #tips_number calc matches 36 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -550,13 +569,13 @@ execute if score #tips_number calc matches 35 \
             "translate":"tacz.gun.db_short.name", \
             "color":"white", \
             "hoverEvent": { \
-                "action": "show_item","contents": {"id": "tacz:modern_kinetic_gun", "components": {"minecraft:custom_data": {"GunId":"tacz:db_short"}}} \   
+                "action": "show_item","contents": {"id": "tacz:modern_kinetic_gun", "components": {"minecraft:custom_data": {"GunId":"tacz:db_short", "AttachmentEXTENDED_MAG":{"components":{"minecraft:custom_data":{"AttachmentId":"tacz:ammo_mod_overpressure_recoil"}}, "count":1, "id":"tacz:attachment"}}}} \   
             } \      
         } \
     ] \
 }
 
-execute if score #tips_number calc matches 36 \
+execute if score #tips_number calc matches 37 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -564,7 +583,7 @@ execute if score #tips_number calc matches 36 \
     "fallback": "スペシャルルートには強力な武器が入っています 白く光ったチェストを探してみよう" \
 }
 
-execute if score #tips_number calc matches 37 \
+execute if score #tips_number calc matches 38 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -575,7 +594,7 @@ execute if score #tips_number calc matches 37 \
     ] \
 }
 
-execute if score #tips_number calc matches 38 \
+execute if score #tips_number calc matches 39 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -583,7 +602,7 @@ execute if score #tips_number calc matches 38 \
     "fallback": "黄色くハイライトされたところに敵がいます 戦うか逃げるかはあなた次第" \
 }
 
-execute if score #tips_number calc matches 39 \
+execute if score #tips_number calc matches 40 \
         run tellraw @s \
 { \
     "color": "aqua", \
@@ -592,6 +611,97 @@ execute if score #tips_number calc matches 39 \
     "with": [ \
         {"translate":"item.minecraft.potion.effect.invisibility", "color": "white"}, \
         {"translate":"effect.minecraft.glowing", "color": "white"} \
+    ] \
+}
+
+execute if score #tips_number calc matches 41 \
+        run tellraw @s \
+{ \
+    "color": "aqua", \
+    "translate": "doomedchunk.tips.40", \
+    "fallback": "遠距離から攻撃するとダメージが低下します %sは近距離向き, %sは遠距離向きです", \
+    "with": [ \
+        { \
+            "translate":"tacz.ammo.9mm.name", \
+            "color":"white", \
+            "hoverEvent": { \
+                "action": "show_item","contents": {"id": "tacz:ammo", "components": {"minecraft:custom_data": {"AmmoId":"tacz:9mm"}}} \   
+            } \      
+        }, \
+        { \
+            "translate":"tacz.ammo.308.name", \
+            "color":"white", \
+            "hoverEvent": { \
+                "action": "show_item","contents": {"id": "tacz:ammo", "components": {"minecraft:custom_data": {"AmmoId":"tacz:308"}}} \   
+            } \      
+        } \
+    ] \
+}
+
+execute if score #tips_number calc matches 42 \
+        run tellraw @s \
+{ \
+    "color": "aqua", \
+    "translate": "doomedchunk.tips.41", \
+    "fallback": "銃弾は%sを破壊します\nまた%sや%s, %sを貫通します", \
+    "with": [ \
+        { \
+            "translate":"block.minecraft.glass", \
+            "color":"white" \ 
+        }, \
+        { \
+            "translate":"block.minecraft.oak_fence", \
+            "color":"white" \ 
+        }, \
+        { \
+            "translate":"block.minecraft.iron_bars", \
+            "color":"white" \ 
+        }, \
+        { \
+            "translate":"block.minecraft.copper_grate", \
+            "color":"white" \ 
+        } \
+    ] \
+}
+
+execute if score #tips_number calc matches 43 \
+        run tellraw @s \
+{ \
+    "color": "aqua", \
+    "translate": "doomedchunk.tips.42", \
+    "fallback": "ショットガンにはノックバック効果があります %sは特に強いノックバックを発生させます", \
+    "with": [ \
+        { \
+            "translate":"tacz.gun.db_short.name", \
+            "color":"white", \
+            "hoverEvent": { \
+                "action": "show_item","contents": {"id": "tacz:modern_kinetic_gun", "components": {"minecraft:custom_data": {"GunId":"tacz:db_short", "AttachmentEXTENDED_MAG":{"components":{"minecraft:custom_data":{"AttachmentId":"tacz:ammo_mod_overpressure_recoil"}}, "count":1, "id":"tacz:attachment"}}}} \   
+            } \      
+        } \
+    ] \
+}
+
+execute if score #tips_number calc matches 44 \
+        run tellraw @s \
+{ \
+    "color": "aqua", \
+    "translate": "doomedchunk.tips.43", \
+    "fallback": "%sや%sには防具に対する貫通力がありません", \
+    "with": [ \
+        { \
+            "translate":"tacz.gun.glock_17.name", \
+            "color":"white", \
+            "hoverEvent": { \
+                "action": "show_item","contents": {"id": "tacz:modern_kinetic_gun", "components": {"minecraft:custom_data": {"GunId":"tacz:glock_17"}}} \   
+            } \      
+        }, \
+        { \
+            "translate":"tacz.gun.aa12.name", \
+            "color":"white", \
+            "hoverEvent": { \
+                "action": "show_item","contents": {"id": "tacz:modern_kinetic_gun", "components": {"minecraft:custom_data": {"GunId":"tacz:aa12"}}} \   
+            } \      
+        } \
     ] \
 }
 
